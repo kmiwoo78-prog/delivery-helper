@@ -6028,6 +6028,16 @@ ${logContent}
                                     모든 배송이 완료되었습니다.<br/>
                                     <span className="text-indigo-900 font-bold text-lg block mt-2">작업 결과가 서버에<br/>자동 저장되었습니다!</span>
                                 </p>
+                                {/* 쿠팡파트너스 배너 - 완료 후 여유 있는 시점에만 노출, 강제성 없음 */}
+                                <a
+                                    href="https://link.coupang.com/a/YOUR_PARTNERS_LINK"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center justify-between gap-2 text-xs text-gray-600 bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 mb-3 hover:bg-gray-100 transition"
+                                >
+                                    <span>🚗 오늘도 고생하셨어요! 차량용품 특가 보기</span>
+                                    <span className="text-gray-400">→</span>
+                                </a>
                                 <div className="flex flex-col gap-3">
                                     <button 
                                         onClick={() => setShowCompletionModal(false)}
